@@ -1,0 +1,57 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    border: 0px;
+}
+html{
+    font-size: 150%;
+    width: 100vw;
+    text-align: center;
+}
+body{
+    background-color: rgb(255, 245, 176);
+    color:black;
+}
+
+/*********NAVIGATION*************/
+nav{
+    text-align: left;
+    position: sticky; top: 0px;
+    background-color: rgba(69, 50, 50, 0.9)    
+}
+a{
+    text-decoration: none;
+    color: black;
+}
+img{
+    max-width: 100%;
+    border: 3px solid rgb(61, 61, 131);
+}
+
+@media screen and (min-width: 769px) {
+   /*desktop styles*/ 
+    
+    main {
+       justify-content: center;
+       padding: 2%;
+    }
+    a:hover{
+    color: aliceblue;
+    }
+        .divp{
+        float: left;
+        width: 46%;
+    }
+    #goldFinch{
+        float: left;
+        width: 46%;
+    }
+    main p{
+        padding:3%
+    }
+    nav{
+        position: relative;
+    }
+
+
+}
